@@ -456,7 +456,7 @@ var IMG={"img/favicon.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAA
       var t = a.t, isi = a.isi;
       if (a.ikon === 'rating') {
         t = r ? r.nama : 'Segera';
-        isi = 'Edisi ' + no + ': ' + (r ? 'max rating ' + r.nama + ' (max score ' + r.skor + ').' : 'max rating belum diumumkan.') + ' ' + a.isi;
+        isi = 'Edisi ' + no + ': ' + (r ? 'max rating ' + r.nama + ' (max score ' + r.skor + ').' : 'UF6 (MAX. Score 27.299)') + ' ' + a.isi;
       }
       return '<article class="item"><div class="ic"><img src="' + im('img/ikon/' + a.ikon + '.webp') + '" width="108" height="108" alt="" loading="lazy"><span>' + e(t) + '</span></div><div><h3>' + e(a.judul) + '</h3><p>' + e(isi) + '</p></div></article>';
     }).join('');
